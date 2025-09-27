@@ -1,0 +1,18 @@
+public/images/arthur.jpg
+public/images/hilda.jpg
+public/images/dora.jpg
+public/images/frank.jpg
+public/images/marlene.jpg
+public/images/raquel.jpg
+public/images/lynn.jpg
+public/images/lionel.jpg
+public/images/kristina.jpg
+function Hero() {
+  return (
+    <div>
+      <img src={`${process.env.PUBLIC_URL}/images/arthur.jpg`} alt="Arthur" />
+    </div>
+  );
+}
+
+ChatGPT Image 11 sept 2025, 06_50_42 p.m..png → chatgpt_image_11_sept_2025_065042_pm.png

@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #8d2688, #c6499e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  padding: 40px;
+  text-align: center;
+  color: #cfd8ff; /* Azul claro para el texto */
+}
+
+.app h1 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(to right, #151415, #0f080e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* Degradado en el título */
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 40px;
+}
